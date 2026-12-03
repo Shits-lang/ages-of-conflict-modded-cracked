@@ -16,6 +16,13 @@ horizons of conflict
 frontiers 
 
 navalinvasions
+
+ihateeveryonemod
+
+providence viewer
+
+mod dependency checker
+
 "
 
  credit to steamrip and  for supplying the crack so I can make pre modded and cracked possible I do check of files are safe before uploading btw also credit to liteapk and 9mod for the android crack

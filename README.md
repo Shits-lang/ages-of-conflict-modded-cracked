@@ -23,18 +23,22 @@ providence viewer
 
 mod dependency checker
 
+ages of conflict mountain claims
+
+ages of configs
+
 "
 
  credit to steamrip and  for supplying the crack so I can make pre modded and cracked possible I do check of files are safe before uploading btw also credit to liteapk and 9mod for the android crack
 ive found out abt the dangers of steam unlocked and will not be using it
-Android: v4.5.2
+Android: v4.5.2 not modded isnt supported by 90% of mods
 
-Windows: 4.5.0 (android don't support mods and 4.5.0 and 4.5.2 are identical and also mods don't support 4.5.2 yet)
+Windows: 4.5.2
 
 Comment if u have ratings or want to tell me to update the version on android or windows and windows mods or if u want me to add more content
 
 Read all the things called readme.txt and howtouse.txt and NOTICE.txt as they contain useful information 
-to run the game extract the .7z file using 7zip or a different 7z extractor that supports 7z ultra compresion when it's done find the windows (supports Linux through wine) folder if Ur on pc if on android go to the android folder
+to run the game extract the .7z file using 7zip or a different 7z extractor that supports 7z ultra compresion when it's done find the windows supports Linux through wine not tested for linux support though folder if Ur on pc if on android go to the android folder
 
 android steps "
 
@@ -45,5 +49,5 @@ windows/linux steps " if ur on windows click the bat file called start-ages of-c
 
 i dont think this will be taken down and if it does i make new repo so i do infact support piracy the old warning against piracy was so that it wouldnt get banned but i aint to worried abt it anymore so pirate away
 
-developer note for v6 "hi shits-lang here i love piracy :)"
-in the werid event this gets taken down i will put a gofile link with the latest ages of conflict cracked modded as a backup mirror in my bio if the link isnt in my bio its a sign that mmy repo is fucked
+developer note for v8.1 "hi shits-lang here i love piracy :) and yes if u saw this before the realese it is a hint its coming today"
+in the werid event this gets taken down i will put a gofile link with the latest ages of conflict cracked modded as a backup mirror in my bio if the link is in my bio its a sign that mmy repo is fucked

@@ -46,7 +46,7 @@ android steps "
 
 make sure the file manager u using allows unknown source download permission though android will prompt u too give permission so not a big deal so after u make sure in the file manager click the apk and if it does ask what app to use chose package installer now it will prompt saying do u want to install click yes now it should work though it will not be modded its only cracked as u cant mod on android version of ages of conflict"
 
-windows/linux steps " if ur on windows click the bat file called start-ages of-conflict if Ur on Linux chmod +x the sh file called linux-launch then run the sh file but for it to work u do need wine 
+windows/linux steps " if ur on windows click the bat file called setupmenu or the3 shortcut in startmenu if u installed extras if Ur on Linux i cant find away for this to work might have to do it on ur own
 
 
 i dont think this will be taken down and if it does i make new repo so i do infact support piracy the old warning against piracy was so that it wouldnt get banned but i aint to worried abt it anymore so pirate away

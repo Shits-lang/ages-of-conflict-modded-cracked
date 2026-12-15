@@ -5,6 +5,8 @@ mods include "
 
 determinismv2
 
+cleos civil wars mod 
+
 skepticssilliermodpack4
 
 provinces of conflict
@@ -15,7 +17,7 @@ War reimagined
 
 horizons of conflict
 
-frontiers 
+echos frontiers 
 
 navalinvasions
 
@@ -46,10 +48,10 @@ android steps "
 
 make sure the file manager u using allows unknown source download permission though android will prompt u too give permission so not a big deal so after u make sure in the file manager click the apk and if it does ask what app to use chose package installer now it will prompt saying do u want to install click yes now it should work though it will not be modded its only cracked as u cant mod on android version of ages of conflict"
 
-windows/linux steps " if ur on windows click the bat file called setupmenu or the3 shortcut in startmenu if u installed extras if Ur on Linux i cant find away for this to work might have to do it on ur own
+windows/linux steps " if ur on windows click the bat file called setupmenu or the shortcut in startmenu if u installed extras if Ur on Linux i cant find away for this to work might have to do it on ur own
 
 
 i dont think this will be taken down and if it does i make new repo so i do infact support piracy the old warning against piracy was so that it wouldnt get banned but i aint to worried abt it anymore so pirate away
 
-developer note for v8.1 "hi shits-lang here i love piracy :) and yes if u saw this before the realese it is a hint its coming today"
+developer note for v9.1 : hi this will be final release until new years merry Christmas and a happy new year ig
 in the werid event this gets taken down i will put a gofile link with the latest ages of conflict cracked modded as a backup mirror in my bio if the link is in my bio its a sign that mmy repo is fucked

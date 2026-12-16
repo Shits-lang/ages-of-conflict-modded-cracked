@@ -57,3 +57,10 @@ developer note for v9.1 : hi this will be final release until new years merry Ch
 in the werid event this gets taken down i will put a gofile link with the latest ages of conflict cracked modded as a backup mirror in my bio if the link is in my bio its a sign that mmy repo is fucked
 
 also for builds before v4.1 click [here](https://github.com/Shits-lang/ages-of-conflict-cracked-modded-betas-and-old-builds/releases/tag/b%26o-b)
+
+
+custom content amount
+Scenarios: 56
+Custom maps: 18
+Saves: 31
+Flag packs: 37

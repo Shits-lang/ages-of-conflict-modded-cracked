@@ -59,7 +59,7 @@ in the werid event this gets taken down i will put a gofile link with the latest
 also for builds before v4.1 click [here](https://github.com/Shits-lang/ages-of-conflict-cracked-modded-betas-and-old-builds/releases/tag/b%26o-b)
 
 
-custom content amount
+custom content amount "
 
 Scenarios: 56
 
@@ -68,3 +68,9 @@ Custom maps: 18
 Saves: 31
 
 Flag packs: 37
+
+"
+
+has a user friendly setup menu cli to checksums install the custom content including shortcuts 
+and much much more read all the releases to know more but make sure to read the latest release bc it will help u use the software correctly
+

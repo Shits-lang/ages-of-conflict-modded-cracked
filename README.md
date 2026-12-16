@@ -74,4 +74,4 @@ Flag packs: 37
 has a user friendly setup menu cli to checksums install the custom content including shortcuts 
 and much much more read all the releases to know more but make sure to read the latest release bc it will help u use the software correctly
 
-if u are reading this say hi in my discussions i added please 
+if u are reading this say hi in my discussions i added and if u want u can ask to help it would really be nice

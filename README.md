@@ -59,7 +59,7 @@ windows/linux steps " if ur on windows click the bat file called setupmenu or th
 
 i dont think this will be taken down and if it does i make new repo so i do infact support piracy the old warning against piracy was so that it wouldnt get banned but i aint to worried abt it anymore so pirate away
 
-developer note for v9.1 : hi this will be final release until new years merry Christmas and a happy new year ig
+developer note v10 : sorry i lied abt waiting to new years but i wanted to make a new update that makes the game better have fun
 in the werid event this gets taken down i will put a gofile link with the latest ages of conflict cracked modded as a backup mirror in my bio if the link is in my bio its a sign that mmy repo is fucked
 
 also for builds before v4.1 click [here](https://github.com/Shits-lang/ages-of-conflict-cracked-modded-betas-and-old-builds/releases/tag/b%26o-b)

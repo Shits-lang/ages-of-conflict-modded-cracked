@@ -61,13 +61,13 @@ also for builds before v4.1 click [here](https://github.com/Shits-lang/ages-of-c
 
 custom content amount "
 
-Scenarios: 56
+Scenarios: 77
 
 Custom maps: 18
 
 Saves: 31
 
-Flag packs: 37
+Flag packs: 38
 
 "
 

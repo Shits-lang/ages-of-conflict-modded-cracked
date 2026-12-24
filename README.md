@@ -8,6 +8,10 @@ atharv's ONLY Flag Map
 
 That Region
 
+countryballs mod
+
+smooth pop ups
+
 Van's globe mod
 
 determinismv2
@@ -60,7 +64,8 @@ windows/linux steps " if ur on windows click the bat file called setupmenu or th
 
 i dont think this will be taken down and if it does i make new repo so i do infact support piracy the old warning against piracy was so that it wouldnt get banned but i aint to worried abt it anymore so pirate away
 
-developer note v10 : sorry i lied abt waiting to new years but i wanted to make a new update that makes the game better have fun
+developer note v10.1 : okay cant make promises but this might be final update till new years but might make a couple of updates if i feel like it before 2027
+
 in the werid event this gets taken down i will put a gofile link with the latest ages of conflict cracked modded as a backup mirror in my bio if the link is in my bio its a sign that mmy repo is fucked
 
 also for builds before v4.1 click [here](https://github.com/Shits-lang/ages-of-conflict-cracked-modded-betas-and-old-builds/releases/tag/b%26o-b)
@@ -68,7 +73,7 @@ also for builds before v4.1 click [here](https://github.com/Shits-lang/ages-of-c
 
 custom content amount "
 
-Scenarios: 77
+Scenarios: 109
 
 Custom maps: 18
 

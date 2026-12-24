@@ -90,7 +90,7 @@ if u are reading this say hi in my discussions i added and if u want u can ask t
 
 read the latest repo is description it tells u how to use it 
 
-it does come with a free trusted vpn from proton bc if u aint using a vpn we got bigger worrys than just a ban from steam like some other priacy sites are bad very naughty who might and can steal ur location duh use common sense idk use a adblocker too while ur at it
+it does not come with a free vpn from proton bc too much space if u want it go to [here](https://protonvpn.com/) bc if u aint using a vpn we got bigger worrys than just a ban from steam like some other priacy sites are bad very naughty who might and can steal ur location duh use common sense idk use a adblocker too while ur at it
 
 if ur wondering like a stupid indivual the thing does exactly what i sounds like  it lets u play modded cracked ages of conflict with alot of extra content to try u fellow ape 
 
